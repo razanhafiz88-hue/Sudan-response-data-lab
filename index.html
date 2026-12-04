@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'">
+  <title>Sudan Response Data Lab</title>
+  <meta name="description" content="Clear, sourced data on Sudan's displacement crisis for diaspora groups, nonprofits, students and journalists.">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Sudan Response Data Lab">
+  <meta property="og:title" content="Sudan Response Data Lab">
+  <meta property="og:description" content="Clear, sourced data on Sudan's displacement crisis.">
+  <meta name="twitter:card" content="summary">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="index.html">Sudan Response <span>Data Lab</span></a>
+      <nav aria-label="Main">
+        <a href="index.html" aria-current="page">Dashboard</a>
+        <a href="briefs/index.html">Briefs</a>
+        <a href="methodology.html">Methods</a>
+        <a href="about.html">About</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <div class="wrap">
+      <div class="hero">
+        <p class="eyebrow">Open data project</p>
+        <h1>Sudan's displacement crisis, in clear numbers</h1>
+        <p class="ar" lang="ar" dir="rtl">مختبر بيانات الاستجابة للسودان</p>
+        <p class="lede">We turn public United Nations data into simple charts and short briefs for Sudanese community groups, nonprofits, students and journalists. Every number links to its source.</p>
+      </div>
+
+      <div class="stats" id="stats" aria-live="polite"></div>
+    </div>
+
+    <section>
+      <div class="wrap">
+        <h2>How displacement has grown</h2>
+        <p class="sub">People from Sudan who are displaced inside the country, or who have fled abroad as refugees or asylum seekers, by year. Source: UNHCR Refugee Data Finder.</p>
+        <div class="card">
+          <h3>People displaced from Sudan, 2015 to latest year</h3>
+          <div class="chart-box" id="chart-displacement" role="img" aria-label="Stacked bar chart of people displaced inside Sudan, refugees and asylum seekers by year"></div>
+          <p class="note">UNHCR figures are end-of-year counts. Agencies count at different dates and with different methods, so totals here will not match every report.</p>
+          <details>
+            <summary>Show the data as a table</summary>
+            <div class="table-wrap">
+              <table id="table-displacement"></table>
+            </div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="wrap">
+        <h2>Where people have gone</h2>
+        <p class="sub">Countries hosting the most refugees and asylum seekers from Sudan at the end of <span id="hosts-year"></span>. Most have crossed into neighboring countries.</p>
+        <div class="card">
+          <h3>Refugees and asylum seekers from Sudan, by host country</h3>
+          <div class="chart-box" id="chart-hosts" role="img" aria-label="Bar chart of refugees and asylum seekers from Sudan by host country"></div>
+          <details>
+            <summary>Show the data as a table</summary>
+            <div class="table-wrap">
+              <table id="table-hosts"></table>
+            </div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="wrap">
+        <h2>Latest briefs</h2>
+        <p class="sub">Short, plain-language summaries of what the data shows.</p>
+        <div class="grid-2">
+          <a class="card brief-link" href="briefs/001-displacement-2015-2025.html">
+            <span class="tag">Brief 001</span>
+            <h3>Four times more people abroad: Sudan's displacement, 2022 to 2025</h3>
+            <p class="note">What changed after April 2023, where people went, and what the 2025 numbers can and cannot tell us.</p>
+          </a>
+          <div class="card">
+            <span class="tag">Coming next</span>
+            <h3>Hunger and food insecurity</h3>
+            <p class="note">Suggest a topic: use the contact link on the About page.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <span>Sudan Response Data Lab · Data last updated <span data-updated></span></span>
+      <span>Independent, nonpartisan, built on public UN data · <a href="methodology.html">Sources and methods</a></span>
+    </div>
+  </footer>
+
+  <script src="data/data.js"></script>
+  <script src="assets/site.js"></script>
+</body>
+</html>

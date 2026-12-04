@@ -1,0 +1,12 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Build output (rebuilt by scripts/build_site.sh)
+_site/
+
+# macOS
+.DS_Store
+
+# Local Claude Code settings (per person, never shared)
+.claude/settings.local.json

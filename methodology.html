@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'">
+  <title>Sources and methods | Sudan Response Data Lab</title>
+  <meta name="description" content="Where the Data Lab's numbers come from, how they are updated, and the rules we follow.">
+  <meta name="twitter:card" content="summary">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="index.html">Sudan Response <span>Data Lab</span></a>
+      <nav aria-label="Main">
+        <a href="index.html">Dashboard</a>
+        <a href="briefs/index.html">Briefs</a>
+        <a href="methodology.html" aria-current="page">Methods</a>
+        <a href="about.html">About</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="article" tabindex="-1">
+    <h1>Sources and methods</h1>
+    <p class="meta">How we collect, check and publish data.</p>
+
+    <h2>Sources</h2>
+    <ul>
+      <li><strong>UNHCR Refugee Data Finder</strong> (<a href="https://api.unhcr.org/docs/refugee-statistics.html" target="_blank" rel="noopener">API documentation</a>). End-of-year counts of refugees, asylum seekers, internally displaced people and returnees with Sudan as country of origin. Downloaded automatically every month.</li>
+      <li><strong>UN OCHA and partner reports on ReliefWeb</strong> (<a href="https://reliefweb.int/country/sdn" target="_blank" rel="noopener">reliefweb.int/country/sdn</a>). Headline figures such as people in need and people facing hunger. Entered by hand with the source name, date and link.</li>
+      <li>Planned: IOM Displacement Tracking Matrix, IPC food security analyses and the UN Financial Tracking Service, all available through the <a href="https://data.humdata.org/group/sdn" target="_blank" rel="noopener">Humanitarian Data Exchange</a>.</li>
+    </ul>
+
+    <h2>How the data is updated</h2>
+    <p>A Python script (<code>scripts/update_data.py</code>) downloads the latest UNHCR figures, saves them as CSV files and rebuilds the data file the website reads. A scheduled GitHub Action runs the script on the first day of every month. All code and data files are public in the project repository.</p>
+
+    <h2>Our rules</h2>
+    <ul>
+      <li><strong>Every number has a source and a date.</strong> If we cannot source it, we do not publish it.</li>
+      <li><strong>We stay neutral.</strong> We report what UN agencies and recognized humanitarian sources publish. We do not take sides in the conflict or assign blame.</li>
+      <li><strong>We show the limits.</strong> Agencies count at different times and in different ways. When figures disagree, we say so.</li>
+      <li><strong>We do not collect money or personal data.</strong> To donate, we point readers to established, registered humanitarian organizations.</li>
+      <li><strong>We correct mistakes in public.</strong> Corrections are listed below with the date.</li>
+    </ul>
+
+    <h2>Corrections</h2>
+    <p>None yet.</p>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <span>Sudan Response Data Lab</span>
+      <span>Independent, nonpartisan, built on public UN data</span>
+    </div>
+  </footer>
+</body>
+</html>
