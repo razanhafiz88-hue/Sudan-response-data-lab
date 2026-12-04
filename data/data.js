@@ -4,30 +4,30 @@ window.SRDL_DATA = {
   "key_figures": [
     {
       "id": "displaced",
-      "label": "People displaced inside Sudan and in other countries",
-      "value": 14000000,
-      "display": "Nearly 14 million",
-      "as_of": "March 2026",
-      "source_name": "OCHA Humanitarian Needs and Response Plan 2026 (via ECHO Daily Flash)",
-      "source_url": "https://reliefweb.int/report/sudan/sudan-release-2026-humanitarian-needs-and-response-plan-hnrp-unocha-echo-daily-flash-2-march-2026"
+      "label": "People displaced inside Sudan",
+      "value": 9100000,
+      "display": "9.1 million",
+      "as_of": "End of 2025",
+      "source_name": "UNHCR Global Trends 2025",
+      "source_url": "https://www.unhcr.org/sites/default/files/2026-06/global-trends-report-2025.pdf"
     },
     {
       "id": "in_need",
       "label": "People who need humanitarian aid in 2026",
-      "value": 33000000,
-      "display": "Over 33 million",
-      "as_of": "2026",
-      "source_name": "ReliefWeb (joint agency statement)",
-      "source_url": "https://reliefweb.int/report/sudan/three-years-suffering-sudan-deepens-global-inaction-persists"
+      "value": 33700000,
+      "display": "33.7 million",
+      "as_of": "March 2026",
+      "source_name": "OCHA Sudan Humanitarian Needs and Response Plan 2026 (summary)",
+      "source_url": "https://www.unocha.org/publications/report/sudan/sudan-humanitarian-needs-and-response-plan-2026-summary"
     },
     {
       "id": "hunger",
       "label": "People facing acute food insecurity",
-      "value": 21000000,
-      "display": "21 million",
-      "as_of": "April 2026",
-      "source_name": "FAO Sudan Representative (UN News)",
-      "source_url": "https://www.globalsecurity.org/military/library/news/2026/04/mil-260410-unnews02.htm"
+      "value": 19500000,
+      "display": "Nearly 19.5 million",
+      "as_of": "May 2026",
+      "source_name": "FAO, UNICEF and WFP joint news release",
+      "source_url": "https://www.fao.org/newsroom/detail/risk-of-famine-persists-as-nearly-19.5-million-people-face-acute-food-insecurity-in-sudan/en"
     },
     {
       "id": "abroad",
